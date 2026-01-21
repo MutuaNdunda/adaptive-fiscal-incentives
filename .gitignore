@@ -1,0 +1,78 @@
+# =========================
+# Python virtual environments
+# =========================
+venv/
+env/
+.venv/
+.virtualenv/
+pip-wheel-metadata/
+
+# =========================
+# Python cache / compiled
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Spyder IDE files
+# =========================
+.spyderproject
+.spyproject
+.spyderworkspace
+.spyder/
+.ropeproject/
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Data files (keep repo clean)
+# =========================
+*.csv
+*.tsv
+*.txt
+*.log
+
+# =========================
+# OS / Editor noise
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Build / distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Test / coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
